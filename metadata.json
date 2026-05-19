@@ -1,0 +1,5 @@
+{
+  "name": "Remix: Shutterstock Auto Metadata Generator",
+  "description": "Automatically generate Shutterstock-compatible metadata (Description, Keywords, Category) for images and videos using AI.",
+  "requestFramePermissions": []
+}
